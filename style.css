@@ -478,6 +478,11 @@ h1.page-title.page-title-lg {
   margin: 0;
 }
 
+.post-caption {
+  margin: 0.5rem 0 0;
+  color: var(--text-light);
+}
+
 .post-authors {
   margin: 0.5rem 0 0;
 }

@@ -616,7 +616,8 @@ h1.page-title.page-title-lg {
   vertical-align: bottom;
 }
 
-/* Only one sub-column (Test CER) per group, so center values under it */
+/* Center the value columns and their headers */
+.cer-table thead th:not(:first-child),
 .cer-table thead tr.sub th,
 .cer-table tbody td {
   text-align: center;

@@ -34,6 +34,18 @@
   <div class="page-body post-body">
     <p>Kaifosh and Reardon <a href="#ref-1">[1]</a> featurize surface electromyographic (sEMG) signals using multivariate power frequency (MPF) features, a spectrotemporal representation adopted from electroencephalography (EEG) and presented as an analogue of log-mel features used in speech processing. Here, we show that the six MPF frequency bands carry largely redundant information and that operating entirely in the temporal domain, rather than the spectrotemporal domain, achieves performance parity on an sEMG-based handwriting task while requiring nearly 2&times; fewer FLOPs overall (6&times; fewer FLOPs in the input featurization step).</p>
 
+    <figure class="cer-table">
+      <table>
+        <thead>
+          <tr><th scope="col">Input features</th><th scope="col">Validation CER</th><th scope="col">Test CER</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">MPF (released checkpoint of <a href="#ref-1">[1]</a>)</th><td>42.57</td><td>30.07</td></tr>
+          <tr><th scope="row">Covariance (ours)</th><td>41.76</td><td><span class="cer">29.22</span><span class="cer-sub">parity in accuracy with 2&times; fewer FLOPs</span></td></tr>
+        </tbody>
+      </table>
+    </figure>
+
     <figure class="post-figure">
       <a href="/blog/images/spike.png"><img src="/blog/images/spike.png" width="2481" height="1700" alt="A single sEMG spike from one wristband channel shown full band and in the six MPF frequency bands, with the power spectral density of isolated spikes and of the whole sentence." /></a>
     </figure>

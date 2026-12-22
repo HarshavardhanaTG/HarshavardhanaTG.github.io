@@ -32,7 +32,7 @@
   </a>
 
   <div class="page-body post-body">
-    <p>Kaifosh and Reardon <a href="#ref-1">[1]</a> featurize surface electromyographic (sEMG) signals using multivariate power frequency (MPF) features, a spectrotemporal representation adopted from electroencephalography (EEG) and presented as an analogue of log-mel features used in speech processing. Here, we show that the six MPF frequency bands carry largely redundant information and that operating entirely in the temporal domain, rather than the spectrotemporal domain, achieves performance parity on an sEMG-based handwriting task while requiring nearly 2&times; fewer FLOPs overall (6&times; fewer FLOPs in the input featurization step), as shown in Table 1.</p>
+    <p>Kaifosh and Reardon <a href="#ref-1">[1]</a> featurize surface electromyographic (sEMG) signals using multivariate power frequency (MPF) features, a spectrotemporal representation adopted from electroencephalography (EEG) and presented as an analogue of log-mel features used in speech processing. Here, we show that the six MPF frequency bands carry largely redundant information and that operating entirely in the temporal domain, rather than the spectrotemporal domain, achieves performance parity on an sEMG-based handwriting task while requiring nearly 2&times; fewer FLOPs overall (6&times; fewer FLOPs in the input featurization step), as shown in Table 1. We provide visually guided explanations in Figures 1, 2, and 3.</p>
 
     <figure class="cer-table">
       <figcaption>Table 1: Mean test character error rate (CER, %). Lower is better. We achieve parity in performance with 2&times; fewer FLOPs (6&times; fewer FLOPs in the input featurization step).</figcaption>
@@ -50,18 +50,24 @@
     <figure class="post-figure">
       <a href="/blog/images/spike.png"><img src="/blog/images/spike.png" width="2481" height="1700" alt="A single sEMG spike from one wristband channel shown full band and in the six MPF frequency bands, with the power spectral density of isolated spikes and of the whole sentence." /></a>
       <figcaption>
-        <p><strong>Left:</strong> An isolated sEMG spike (channel 15) filtered into the six frequency bands used in MPF featurization. Vertical bars indicate the amplitude scale of each trace. The spike is evident across all frequency bands except 700&ndash;1000 Hz, which is predominantly noise.</p>
+        <p>Figure 1: <strong>Left:</strong> An isolated sEMG spike (channel 15) filtered into the six frequency bands used in MPF featurization. Vertical bars indicate the amplitude scale of each trace. The spike is evident across all frequency bands except 700&ndash;1000 Hz, which is predominantly noise.</p>
         <p><strong>Right:</strong> Power spectral densities of 15 isolated spikes (grey), their mean (solid line), and the entire 11.3 s recording of the sentence &ldquo;that will be lovely&rdquo; (dashed line), estimated using 32 ms windows. The spectrum of the entire recording closely matches the mean spectrum of isolated spikes (<em>r</em> = 0.99 between log-power spectra), differing primarily in magnitude owing to periods of muscle inactivity.</p>
         <p>The sEMG signal is a superposition of motor unit action potentials, each distributing its power across the frequency bands below 700 Hz in broadly similar proportions. Consequently, decomposing the signal into multiple frequency bands largely captures redundant manifestations of the same underlying neuromotor activity. This contrasts with acoustic speech, where changes in vocal tract configuration selectively amplify or attenuate different frequency components, producing distinct spectral signatures for different speech sounds. No analogous mechanism reshapes the sEMG spectrum according to the characters being written, resulting in the individual MPF frequency bands carrying largely redundant information.</p>
       </figcaption>
     </figure>
 
     <figure class="post-figure">
-      <a href="/blog/images/emg.png"><img src="/blog/images/emg.png" width="2754" height="2544" alt="sEMG for the sentence &ldquo;that will be lovely&rdquo;: time-domain covariance features and the six MPF band features across 16 channels, with the correlation of each band with the covariance features over time." /></a>
+      <a href="/blog/images/emg.png"><img src="/blog/images/emg.png" width="2754" height="2544" alt="sEMG for the sentence &ldquo;that will be lovely&rdquo;: time-domain covariance features and the six MPF band features across 16 channels, with the correlation between neighbouring bands over time." /></a>
+      <figcaption>
+        <p>Figure 2: Diagonal entries of the time-domain covariance features (top row) and of the spectro-temporal MPF features in each of the six frequency bands (rows below), for the sentence &ldquo;that will be lovely&rdquo;. Each row shows the 16 electrodes over time, scaled between 0 and 1. The trace between two neighbouring bands is their correlation across the 16 electrodes at each time step. Neighbouring bands below 700 Hz stay strongly correlated throughout (median 0.88&ndash;0.94), and each of these bands is also strongly correlated with the time-domain covariance (<em>r</em> = 0.83&ndash;0.94, given under each band name). The 700&ndash;1000 Hz band is the exception (0.50 with its neighbour, 0.54 with the covariance) and is mostly noise.</p>
+      </figcaption>
     </figure>
 
     <figure class="post-figure">
       <a href="/blog/images/audio.png"><img src="/blog/images/audio.png" width="2137" height="927" alt="Mel-scale spectrogram of audio for the sentence &ldquo;that will be lovely&rdquo;." /></a>
+      <figcaption>
+        <p>Figure 3: Mel-scale spectrogram of the audio recording of the sentence &ldquo;that will be lovely&rdquo;.</p>
+      </figcaption>
     </figure>
 
     <h2>References</h2>

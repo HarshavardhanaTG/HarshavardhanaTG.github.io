@@ -486,6 +486,8 @@ h1.page-title.page-title-lg {
 /* Figures in a blog post */
 .post-figure {
   margin: 1.5rem 0;
+  padding: 1rem;
+  border: 1px solid var(--border);
 }
 
 .post-figure img {
@@ -495,8 +497,7 @@ h1.page-title.page-title-lg {
 }
 
 .post-figure figcaption {
-  font-size: 0.95rem;
-  margin-top: 0.6rem;
+  margin-top: 0.75rem;
 }
 
 .post-authors {

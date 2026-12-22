@@ -7,7 +7,7 @@
 <title>sEMG Band Powers Are Redundant · Harsha Gowda</title>
 <meta name="description" content="sEMG band powers are redundant — a blog post by Harsha Gowda." />
 <link rel="icon" type="image/png" href="/assets/img/brain.png" />
-<link rel="stylesheet" href="/style.css?v=79" />
+<link rel="stylesheet" href="/style.css?v=80" />
 </head>
 <body>
 <header class="site-header">
@@ -49,6 +49,7 @@
 
     <figure class="post-figure">
       <a href="/blog/images/spike.png"><img src="/blog/images/spike.png" width="2481" height="1700" alt="A single sEMG spike from one wristband channel shown full band and in the six MPF frequency bands, with the power spectral density of isolated spikes and of the whole sentence." /></a>
+      <figcaption>Left: one isolated sEMG spike (channel 15), filtered into the six frequency bands used by MPF features. Vertical bars give the amplitude scale of each trace. A single spike appears in every band. Right: power spectral density of 15 isolated spikes (grey), their mean (solid), and the whole 11.3 s recording of the sentence &ldquo;that will be lovely&rdquo; (dashed), all from 32 ms windows. The whole recording has the same spectral shape as a single spike (<em>r</em> = 0.99 between log spectra), only at lower power because it includes quiet periods. sEMG is a sum of such spikes, and each spike spreads its power across all the bands in roughly the same proportions. Splitting the signal into bands therefore looks at the same spikes six times. Unlike speech, where the vocal tract reshapes the spectrum for each sound, nothing in sEMG boosts or suppresses particular frequencies depending on what is written, so the bands carry largely redundant information.</figcaption>
     </figure>
 
     <figure class="post-figure">

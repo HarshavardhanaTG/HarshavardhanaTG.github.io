@@ -494,6 +494,11 @@ h1.page-title.page-title-lg {
   height: auto;
 }
 
+.post-figure figcaption {
+  font-size: 0.95rem;
+  margin-top: 0.6rem;
+}
+
 .post-authors {
   margin: 0.5rem 0 0;
 }

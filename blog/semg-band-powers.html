@@ -7,7 +7,7 @@
 <title>sEMG Band Powers Are Redundant · Harsha Gowda</title>
 <meta name="description" content="sEMG band powers are redundant — a blog post by Harsha Gowda." />
 <link rel="icon" type="image/png" href="/assets/img/brain.png" />
-<link rel="stylesheet" href="/style.css?v=83" />
+<link rel="stylesheet" href="/style.css?v=84" />
 </head>
 <body>
 <header class="site-header">
@@ -32,7 +32,7 @@
   </a>
 
   <div class="page-body post-body">
-    <p>Kaifosh and Reardon <a href="#ref-1">[1]</a> featurize surface electromyographic (sEMG) signals using multivariate power frequency (MPF) features, a spectrotemporal representation presented as an analogue of log-mel features used in speech processing. Here, we show that the six MPF frequency bands carry largely redundant information, using two tasks from <a href="#ref-1">[1]</a>. In the handwriting task, individuals wear an sEMG wristband and write characters, while the recorded muscle activity is used to decode the written characters. On this task, operating entirely in the <em>temporal</em> domain, rather than the <em>spectrotemporal</em> domain, achieves performance parity while requiring nearly 2&times; fewer FLOPs overall (6&times; fewer FLOPs in the input featurization step), as shown in Table 1. In the task of decoding discrete hand gestures from sEMG, we trained models on the signal bandpass-filtered to a single MPF frequency band at a time, and the classification error rate (CLER) of several single-band models is close to that of the full-band model, as shown in Table 2. We provide visually guided explanations in Figures 1, 2, and 3.</p>
+    <p>Kaifosh and Reardon <a href="#ref-1">[1]</a> featurize surface electromyographic (sEMG) signals using multivariate power frequency (MPF) features, a spectrotemporal representation presented as an analogue of log-mel features used in speech processing. Here, we show that the six MPF frequency bands carry largely redundant information, using two tasks from <a href="#ref-1">[1]</a>. In the handwriting task, individuals wear an sEMG wristband and write characters, while the recorded muscle activity is used to decode the written characters. On this task, operating entirely in the <strong><em>temporal</em></strong> domain, rather than the <strong><em>spectrotemporal</em></strong> domain, achieves performance parity while requiring nearly 2&times; fewer FLOPs overall (6&times; fewer FLOPs in the input featurization step), as shown in Table 1. In the task of decoding discrete hand gestures from sEMG, we trained models on the signal bandpass-filtered to a single MPF frequency band at a time, and the classification error rate (CLER) of several single-band models is close to that of the full-band model, as shown in Table 2. We provide visually guided explanations in Figures 1, 2, and 3.</p>
 
     <figure class="cer-table">
       <figcaption>Table 1: Mean test character error rate (CER, %). Lower is better. We achieve parity in performance with 2&times; fewer FLOPs (6&times; fewer FLOPs in the input featurization step).</figcaption>
@@ -47,8 +47,8 @@
       </table>
     </figure>
 
-    <figure class="cer-table">
-      <figcaption>Table 2: Mean test classification error rate (CLER) on the discrete hand gestures task of <a href="#ref-1">[1]</a>, for models trained on a single frequency band. Lower is better.</figcaption>
+    <figure class="cer-table cer-table-narrow">
+      <figcaption>Table 2: Test classification error rate (CLER; lower is better) on the discrete gesture recognition task of <a href="#ref-1">[1]</a>, comparing the released full-band model with the same network trained independently on each of the six frequency bands (isolated using a fourth-order Butterworth band-pass filter). All six frequency bands independently achieve substantially better-than-chance performance (CLER of 0.17&ndash;0.27, compared with a chance-level CLER of approximately 0.89), with four of the six bands achieving performance within 0.04 of the full-band model (CLER of 0.18). These results indicate that individual frequency bands retain most of the discriminative information required for gesture recognition, highlighting the redundancy across MPF frequency bands.</figcaption>
       <table>
         <thead>
           <tr><th scope="col">Frequency band</th><th scope="col">Test CLER</th></tr>

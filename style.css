@@ -575,6 +575,19 @@ h1.page-title.page-title-lg {
   border-bottom: 2px solid var(--text);
 }
 
+/* Narrow variant: the table shrinks to its content and is centered;
+   the caption keeps the full width */
+.cer-table.cer-table-narrow table {
+  width: auto;
+  margin: 0 auto;
+}
+
+.cer-table.cer-table-narrow th,
+.cer-table.cer-table-narrow td {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
 .cer-table th,
 .cer-table td {
   padding: 0.35rem 0.75rem;

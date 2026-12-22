@@ -50,7 +50,7 @@
     <figure class="post-figure">
       <a href="/blog/images/spike.png"><img src="/blog/images/spike.png" width="2481" height="1700" alt="A single sEMG spike from one wristband channel shown full band and in the six MPF frequency bands, with the power spectral density of isolated spikes and of the whole sentence." /></a>
       <figcaption>
-        <p>Figure 1: <strong>Left:</strong> An isolated sEMG spike (channel 15) filtered into the six frequency bands used in MPF featurization. Vertical bars indicate the amplitude scale of each trace. The spike is evident across all frequency bands except 700&ndash;1000 Hz, which is predominantly noise.</p>
+        <p>Figure 1: <strong>Left:</strong> An isolated sEMG spike (channel 15) from the sEMG-to-handwriting decoding task, filtered into the six frequency bands used in MPF featurization. Vertical bars indicate the amplitude scale of each trace. The spike is evident across all frequency bands except 700&ndash;1000 Hz, which is predominantly noise.</p>
         <p><strong>Right:</strong> Power spectral densities of 15 isolated spikes (grey), their mean (solid line), and the entire 11.3 s recording of the sentence &ldquo;that will be lovely&rdquo; (dashed line), estimated using 32 ms windows. The spectrum of the entire recording closely matches the mean spectrum of isolated spikes (<em>r</em> = 0.99 between log-power spectra), differing primarily in magnitude owing to periods of muscle inactivity.</p>
         <p>The sEMG signal is a superposition of motor unit action potentials, each distributing its power across the frequency bands below 700 Hz in broadly similar proportions. Consequently, decomposing the signal into multiple frequency bands largely captures redundant manifestations of the same underlying neuromotor activity. This contrasts with acoustic speech, where changes in vocal tract configuration selectively amplify or attenuate different frequency components, producing distinct spectral signatures for different speech sounds. No analogous mechanism reshapes the sEMG spectrum according to the characters being written, resulting in the individual MPF frequency bands carrying largely redundant information.</p>
       </figcaption>
@@ -64,9 +64,9 @@
     </figure>
 
     <figure class="post-figure">
-      <a href="/blog/images/audio.png"><img src="/blog/images/audio.png" width="2137" height="927" alt="Mel-scale spectrogram of audio for the sentence &ldquo;that will be lovely&rdquo;." /></a>
+      <a href="/blog/images/audio.png?v=2"><img src="/blog/images/audio.png?v=2" width="2137" height="927" alt="Log-mel spectrogram of the spoken sentence &ldquo;that will be lovely&rdquo;, with dashed lines at letter boundaries and a box on each letter marking the frequency range that holds most of its power." /></a>
       <figcaption>
-        <p>Figure 3: Mel-scale spectrogram of the audio recording of the sentence &ldquo;that will be lovely&rdquo;.</p>
+        <p>Figure 3: Log-mel spectrogram of the spoken sentence &ldquo;that will be lovely&rdquo; (80 mel bands from 0 to 8 kHz, 25 ms windows every 10 ms, power in dB relative to the maximum). Dashed lines mark the letter boundaries from forced alignment. Each box spans the frequency range that holds the middle 80% of that letter&rsquo;s power. The range changes from letter to letter (for example 200&ndash;920 Hz for &ldquo;a&rdquo; and 240&ndash;320 Hz for &ldquo;v&rdquo;), and the pattern above 1 kHz changes as well. In speech, the vocal tract reshapes the spectrum for each sound, so different frequency bands carry different information.</p>
       </figcaption>
     </figure>
 

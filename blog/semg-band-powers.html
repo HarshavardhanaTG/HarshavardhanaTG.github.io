@@ -7,7 +7,7 @@
 <title>sEMG Band Powers Are Redundant · Harsha Gowda</title>
 <meta name="description" content="sEMG band powers are redundant — a blog post by Harsha Gowda." />
 <link rel="icon" type="image/png" href="/assets/img/brain.png" />
-<link rel="stylesheet" href="/style.css?v=81" />
+<link rel="stylesheet" href="/style.css?v=82" />
 </head>
 <body>
 <header class="site-header">
@@ -49,7 +49,11 @@
 
     <figure class="post-figure">
       <a href="/blog/images/spike.png"><img src="/blog/images/spike.png" width="2481" height="1700" alt="A single sEMG spike from one wristband channel shown full band and in the six MPF frequency bands, with the power spectral density of isolated spikes and of the whole sentence." /></a>
-      <figcaption>Left: one isolated sEMG spike (channel 15), filtered into the six frequency bands used by MPF features. Vertical bars give the amplitude scale of each trace. A single spike appears in every band. Right: power spectral density of 15 isolated spikes (grey), their mean (solid), and the whole 11.3 s recording of the sentence &ldquo;that will be lovely&rdquo; (dashed), all from 32 ms windows. The whole recording has the same spectral shape as a single spike (<em>r</em> = 0.99 between log spectra), only at lower power because it includes quiet periods. sEMG is a sum of such spikes, and each spike spreads its power across all the bands in roughly the same proportions. Splitting the signal into bands therefore looks at the same spikes six times. Unlike speech, where the vocal tract reshapes the spectrum for each sound, nothing in sEMG boosts or suppresses particular frequencies depending on what is written, so the bands carry largely redundant information.</figcaption>
+      <figcaption>
+        <p><strong>Left:</strong> An isolated sEMG spike (channel 15) filtered into the six frequency bands used in MPF featurization. Vertical bars indicate the amplitude scale of each trace. The spike is evident across all frequency bands except 700&ndash;1000 Hz, which is predominantly noise.</p>
+        <p><strong>Right:</strong> Power spectral densities of 15 isolated spikes (grey), their mean (solid line), and the entire 11.3 s recording of the sentence &ldquo;that will be lovely&rdquo; (dashed line), estimated using 32 ms windows. The spectrum of the entire recording closely matches the mean spectrum of isolated spikes (<em>r</em> = 0.99 between log-power spectra), differing primarily in magnitude owing to periods of muscle inactivity.</p>
+        <p>The sEMG signal is a superposition of motor unit action potentials, each distributing its power across the frequency bands below 700 Hz in broadly similar proportions. Consequently, decomposing the signal into multiple frequency bands largely captures redundant manifestations of the same underlying neuromotor activity. This contrasts with acoustic speech, where changes in vocal tract configuration selectively amplify or attenuate different frequency components, producing distinct spectral signatures for different speech sounds. No analogous mechanism reshapes the sEMG spectrum according to the characters being written, resulting in the individual MPF frequency bands carrying largely redundant information.</p>
+      </figcaption>
     </figure>
 
     <figure class="post-figure">

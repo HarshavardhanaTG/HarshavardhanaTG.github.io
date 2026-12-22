@@ -500,6 +500,14 @@ h1.page-title.page-title-lg {
   margin-top: 0.75rem;
 }
 
+.post-figure figcaption p {
+  margin: 0 0 0.75rem;
+}
+
+.post-figure figcaption p:last-child {
+  margin-bottom: 0;
+}
+
 .post-authors {
   margin: 0.5rem 0 0;
 }

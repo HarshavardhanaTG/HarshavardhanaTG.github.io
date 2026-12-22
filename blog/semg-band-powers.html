@@ -7,7 +7,7 @@
 <title>sEMG Band Powers Are Redundant · Harsha Gowda</title>
 <meta name="description" content="sEMG band powers are redundant — a blog post by Harsha Gowda." />
 <link rel="icon" type="image/png" href="/assets/img/brain.png" />
-<link rel="stylesheet" href="/style.css?v=77" />
+<link rel="stylesheet" href="/style.css?v=78" />
 </head>
 <body>
 <header class="site-header">
@@ -28,6 +28,19 @@
 
   <div class="page-body post-body">
     <p>Kaifosh and Reardon <a href="#ref-1">[1]</a> featurize surface electromyographic (sEMG) signals using multivariate power frequency (MPF) features, a spectrotemporal representation adopted from electroencephalography (EEG) and presented as an analogue of log-mel features used in speech processing. Here, we show that the six MPF frequency bands carry largely redundant information and that operating entirely in the temporal domain, rather than the spectrotemporal domain, achieves performance parity on an sEMG-based handwriting task while requiring nearly 2&times; fewer FLOPs overall (6&times; fewer FLOPs in the input featurization step).</p>
+
+    <figure class="post-figure">
+      <a href="/blog/images/pulse.png"><img src="/blog/images/pulse.png" width="2481" height="1700" alt="A single sEMG pulse from one wristband channel shown full band and in the six MPF frequency bands, with the power spectral density of isolated pulses and of the whole sentence." /></a>
+    </figure>
+
+    <div class="post-figure-row">
+      <figure class="post-figure">
+        <a href="/blog/images/emg.png"><img src="/blog/images/emg.png" width="2754" height="2544" alt="sEMG for the sentence &ldquo;that will be lovely&rdquo;: time-domain covariance features and the six MPF band features across 16 channels, with the correlation of each band with the covariance features over time." /></a>
+      </figure>
+      <figure class="post-figure">
+        <a href="/blog/images/audio.png"><img src="/blog/images/audio.png" width="2137" height="927" alt="Mel-scale spectrogram of audio for the sentence &ldquo;that will be lovely&rdquo;." /></a>
+      </figure>
+    </div>
 
     <h2>Reference</h2>
     <p class="post-ref" id="ref-1">[1] Kaifosh, P. &amp; Reardon, T. R. A generic non-invasive neuromotor interface for human-computer interaction. <em>Nature</em> <strong>645</strong>, 702&ndash;711 (2025).</p>

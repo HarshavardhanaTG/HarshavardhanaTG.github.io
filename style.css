@@ -483,6 +483,35 @@ h1.page-title.page-title-lg {
   color: var(--text-light);
 }
 
+/* Figures in a blog post; .post-figure-row puts two side by side */
+.post-figure {
+  margin: 1.5rem 0;
+}
+
+.post-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.post-figure-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+  margin: 1.5rem 0;
+}
+
+.post-figure-row .post-figure {
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .post-figure-row {
+    grid-template-columns: 1fr;
+  }
+}
+
 .post-authors {
   margin: 0.5rem 0 0;
 }

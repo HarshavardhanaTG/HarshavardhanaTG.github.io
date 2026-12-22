@@ -497,6 +497,7 @@ h1.page-title.page-title-lg {
 }
 
 .post-figure figcaption {
+  font-size: 0.9em;
   margin-top: 0.75rem;
 }
 
